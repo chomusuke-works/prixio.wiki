@@ -10,6 +10,15 @@ Pour rechercher un produit, taper une partie de son nom ou son numéro EAN (le n
 
 ![search](https://github.com/user-attachments/assets/bf164aae-90f5-40bf-92b6-5428f6f6da65)
 
+## Ajouter un produit
+Si le produit recherché ne se trouve pas dans la base de données, un bouton apparaît pour permettre l'ajout du produit souhaité.
+
+![no-product](https://github.com/user-attachments/assets/11d5f424-ae6d-4ad8-bb6d-755d6b53c29c)
+
+Le nom entré dans la recherche est automatiquement repris pour le nom du nouveau produit.
+
+![add-product](https://github.com/user-attachments/assets/79fc51e9-e159-4392-9141-5c2d300fe393)
+
 ## Ajouter une observation
 Pour ajouter une observation de prix et contribuer au jeu de données, cliquer sur le bouton "+ ajouter une observation" en haut à droite de la page du produit. Un formulaire s'affiche pour demander le magasin, le prix et la date de l'observation. Il est possible d'ajouter un magasin en sélectionnant "Ajouter un nouveau supermarché..." dans le menu déroulant.
 
