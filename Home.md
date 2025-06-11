@@ -1,5 +1,3 @@
-# Guide d'utilisation
-
 Ce guide montre comment utiliser les fonctionnalités de Prixio.
 
 ## Page d'accueil
